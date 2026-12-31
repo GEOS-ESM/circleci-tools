@@ -19,7 +19,7 @@ parameters:
     enum: ["medium", "large", "xlarge"]
   baselibs_version:
     type: string
-    default: v8.34.0
+    default: v8.36.1
     description: "Baselibs version to use"
   bcs_version:
     type: string
