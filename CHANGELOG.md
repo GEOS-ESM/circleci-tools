@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Update to Baselibs 8.36.1 by default
+- Update to Baselibs 8.37.0 by default
 - Update ifx executors to use Intel 2026.3 and Intel MPI 2021.20
 - Default job compiler to `ifx`
 
