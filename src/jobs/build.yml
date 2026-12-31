@@ -8,9 +8,9 @@ parameters:
     description: "Name of the repo to act upon"
   compiler:
     type: enum
-    default: ifort
+    default: ifx
     description: "Compiler to use"
-    enum: ["ifort", "gfortran", "ifx", "gfortran-16"]
+    enum: ["gfortran", "ifx", "gfortran-16"]
   resource_class:
     type: enum
     default: large
@@ -18,7 +18,7 @@ parameters:
     enum: ["medium", "large", "xlarge"]
   baselibs_version:
     type: string
-    default: v8.34.0
+    default: v8.37.0
     description: "Baselibs version to use"
   regression_version:
     type: string

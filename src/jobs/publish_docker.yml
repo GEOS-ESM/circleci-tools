@@ -43,9 +43,9 @@ parameters:
     description: "Base Docker Image Name"
   compiler_name:
     type: enum
-    default: ifort
+    default: ifx
     description: "Compiler Name on image"
-    enum: ["ifort", "gcc", "ifx"]
+    enum: ["gcc", "ifx"]
   compiler_version:
     type: string
     default: ""
@@ -61,7 +61,7 @@ parameters:
     description: "MPI Version on image"
   baselibs_version:
     type: string
-    default: v8.34.0
+    default: v8.37.0
     description: "Baselibs version to use"
   bcs_version:
     type: string

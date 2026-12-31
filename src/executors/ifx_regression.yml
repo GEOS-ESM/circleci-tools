@@ -8,7 +8,7 @@ parameters:
     type: string
   baselibs_version:
     description: "Version of Baselibs to use"
-    default: v8.34.0
+    default: v8.37.0
     type: string
   regression_version:
     description: "Version of regression data to use"
@@ -16,7 +16,7 @@ parameters:
     type: string
 
 docker:
-  - image: gmao/ubuntu24-geos-env-regression:<< parameters.baselibs_version >>-intelmpi_2021.17-ifx_2025.3-regression_<< parameters.regression_version >>
+  - image: gmao/ubuntu24-geos-env-regression:<< parameters.baselibs_version >>-intelmpi_2021.20-ifx_2026.3-regression_<< parameters.regression_version >>
     auth:
       username: $DOCKERHUB_USER
       password: $DOCKERHUB_AUTH_TOKEN
