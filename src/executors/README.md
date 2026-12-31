@@ -32,7 +32,7 @@ CircleCI jobs. Executors are named to match the Fortran compiler, with `_bcs` va
 All compiler executors accept the following parameters:
 
 - `resource_class`: Resource class to use (default: `large`)
-- `baselibs_version`: Version of Baselibs to use (default: `v9.16.1`)
+- `baselibs_version`: Version of Baselibs to use (default: `v9.17.0`)
 
 The `_bcs` variants additionally accept:
 
