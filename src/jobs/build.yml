@@ -8,9 +8,9 @@ parameters:
     description: "Name of the repo to act upon"
   compiler:
     type: enum
-    default: ifort
+    default: ifx
     description: "Compiler to use"
-    enum: ["ifort", "gfortran", "ifx", "gfortran-16"]
+    enum: ["gfortran", "ifx", "gfortran-16"]
   resource_class:
     type: enum
     default: large

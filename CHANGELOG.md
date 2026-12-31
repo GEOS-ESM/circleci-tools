@@ -7,12 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [6.19.0] - 2026-12-31
+## [8.0.0] - 2026-12-31
 
 ### Changed
 
 - Update to Baselibs 9.16.1 by default
 - Update ifx executors to use Intel 2026.3 and Intel MPI 2021.20
+- Default job compiler to `ifx`
+
+### Removed
+
+- Remove `ifort` executors and compiler option (gFTL v1.18.0 dropped `ifort` support)
 
 ## [6.18.0] - 2026-11-25
 
